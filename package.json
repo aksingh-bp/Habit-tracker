@@ -1,0 +1,12 @@
+{
+  "name": "habit-tracker",
+  "version": "1.0.0",
+  "description": "HabitFlow - Minimalist Habit Tracker with Streaks and Heatmaps",
+  "scripts": {
+    "client": "cd client && npm start",
+    "server": "cd server && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": ["habit", "tracker", "streaks", "heatmap", "mern"],
+  "license": "MIT"
+}
